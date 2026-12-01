@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">갤러리 길잡이</string>
+    <string name="guide_service_description">삼성 갤러리에서 눌러야 할 곳을 화살표와 설명창으로 알려 줍니다. 안내하는 동안에만 갤러리 화면의 글자와 누른 탭을 확인하며, 저장하거나 보내지 않고 대신 누르지도 않습니다.</string>
+</resources>
